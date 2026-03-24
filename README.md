@@ -1,8 +1,10 @@
 # Civic Legislators & Legislation Tool
 
+> **Status:** Active
+
 Open WebUI tool for searching state legislators, legislative bills, and census demographics.
 
-Part of the [Civic Intelligence Platform](https://github.com/unreliable-machine/civic-tools) for [Change Agent AI](https://thechange.ai).
+Part of the [Change Agent Civic Intelligence Platform](https://github.com/unreliable-machine/civic-tools/blob/main/PLATFORM.md).
 
 ## Installation
 
